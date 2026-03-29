@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Junaid Ahmad - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+            font-family: sans-serif;
+            background-color: #c9cdd6;
+
+        }
+
+        #main {
+            max-width: 780px;
+            width: 95%;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: clamp(20px, 5vw, 50px) clamp(15px, 4vw, 55px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+
+        }
+
+        #header h1 {
+            font-size: clamp(22px, 5vw, 38px);
+            font-weight: 800;
+            letter-spacing: clamp(2px, 1vw, 6px);
+            color: #111;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        #header p {
+            font-size: 13px;
+            letter-spacing: 3px;
+            color: #333;
+            margin-bottom: 18px;
+        }
+
+        #contact {
+            background-color: #e2e5ec;
+            padding: 10px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #contact span {
+            display: flex;
+            align-items: center;
+            font-size: 12px;
+            color: #1a1a1a;
+        }
+
+        #contact i {
+            margin-right: 6px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .sep {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .sec {
+            margin-top: 28px;
+        }
+
+        .sec-head {
+            border-bottom: 2px solid #1a1a1a;
+            margin-bottom: 14px;
+        }
+
+        .sec-head h2 {
+            display: inline-block;
+            background-color: #d0d4dc;
+            color: #111;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 7px 16px 7px 12px;
+            position: relative;
+        }
+
+        /* about section */
+        #about p {
+            font-size: 13px;
+            color: #1a1a1a;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        /* edu styles */
+        #edu-item {
+            margin-bottom: 14px;
+        }
+
+        #edu-item div {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 5px;
+        }
+
+        #edu-item h3 {
+            font-size: 13px;
+            font-weight: 700;
+            color: #111;
+            text-transform: uppercase;
+        }
+
+        #edu-item span {
+            font-size: 12px;
+            color: #111;
+        }
+
+        #edu-item p {
+            font-size: 12px;
+            color: #444;
+            margin-top: 2px;
+        }
+
+        #skills {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        #skills ul {
+            min-width: 120px;
+            flex: 1;
+            padding-left: 18px;
+        }
+
+        #skills li {
+            font-size: 12px;
+            color: #1a1a1a;
+            line-height: 1.7;
+        }
+
+        /* work section */
+        #work-item {
+            margin-bottom: 16px;
+        }
+
+        #work-item div {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+            gap: 5px;
+        }
+
+        #work-item h3 {
+            font-size: 13px;
+            font-weight: 700;
+            color: #111;
+        }
+
+        #work-item span {
+            font-size: 12px;
+            font-weight: 700;
+            color: #111;
+        }
+
+        #work-item ul {
+            padding-left: 18px;
+        }
+
+        #work-item li {
+            font-size: 12px;
+            color: #1a1a1a;
+            line-height: 1.65;
+            margin-bottom: 3px;
+        }
+
+        .line {
+            border: none;
+            border-top: 1px solid #d0d0d0;
+            margin: 14px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="main">
+        <div id="header">
+            <h1>Junaid Ahmad</h1>
+            <p>AI & ML Engineer</p>
+        </div>
+        <div id="contact">
+            <span><i class="ri-phone-line"></i> 03135398006</span>
+            <span class="sep">*</span>
+            <span><i class="ri-map-pin-line"></i> Sialkot, Pakistan</span>
+            <span class="sep">*</span>
+            <span><i class="ri-mail-line"></i> junaid02862@gmail.com</span>
+        </div>
+
+        <!-- about me -->
+        <div class="sec" id="about">
+            <div class="sec-head">
+                <h2>About Me</h2>
+            </div>
+            <p>I am an AI student at the University of Management and Technology and I am striving to acquire applicable
+                skills in various fields of artificial intelligence. My projects have taught me how to train models to
+                deal with real-life tasks, to use NLP techniques to achieve intelligent information retrieval, or to use
+                pathfinding algorithms in robotics simulation. I am an inquisitive learner who likes to create, and I am
+                constantly seeking to expand my knowledge on the topic of utilizing AI to explore a problem that is
+                relevant.
+            </p>
+        </div>
+
+        <!-- education -->
+        <div class="sec">
+            <div class="sec-head">
+                <h2>Education</h2>
+            </div>
+            <div id="edu-item">
+                <div>
+                    <h3>Bachelor in Artificial Intelligence (BSAI).</h3>
+                    <span>2023 - Ongoing</span>
+                </div>
+                <p>From University of Management and Technology (UMT).</p>
+            </div>
+            <div id="edu-item">
+                <div>
+                    <h3>FSC Pre-Medical</h3>
+                    <span>2021 - 2023</span>
+                </div>
+                <p>From Punjab Group of Colleges.</p>
+            </div>
+        </div>
+
+        <!-- skills -->
+        <div class="sec">
+            <div class="sec-head">
+                <h2>Skills</h2>
+            </div>
+            <div id="skills">
+                <ul>
+                    <li>Python</li>
+                    <li>python EDA libraries</li>
+                    <li>Assembly Language</li>
+
+                </ul>
+                <ul>
+                    <li>Wordpress</li>
+                    <li>Computer Networks</li>
+                    <li>DSA</li>
+                </ul>
+                <ul>
+                    <li>SQL</li>
+                    <li>Cloudflare</li>
+                </ul>
+                
+            </div>
+        </div>
+
+        <!-- work experience -->
+        <div class="sec">
+            <div class="sec-head">
+                <h2>Work Experience</h2>
+            </div>
+            <div id="work-item">
+
+            </div>
+            <hr class="line">
+            <div id="work-item">
+                <div>
+                    <h3>Path Finding Using A* Algorithm</h3>
+                    <span>Project</span>
+                </div>
+                <ul>
+                    <li>Created a Python simulator of robotics to work out and plot the shortest paths with A*
+                        algorithm.</li>
+                    <li>Skilled identification of algorithm, writing and knowledge of computer code and pathfinding
+                        concepts.</li>
+                </ul>
+            </div>
+            <hr class="line">
+            <div id="work-item">
+                <div>
+                    <h3>Machine learning Face emotions detecting Project.</h3>
+                    <span>Project</span>
+                </div>
+                <ul>
+                    <li>A system was created to recognize emotion utilizing the majority of the deep learning seven
+                        human emotions on face images.</li>
+                    <li>Pre-processed data of FER2013 has been removed to eliminate duplicates, augmentation and balance
+                        of the data.</li>
+                    <li>Streamlined CNN models and EfficientNetB0 transfer learning of a number of.</li>
+                    <li>A validation accuracy of about 70 percent was already realized and provided an opportunity
+                        applicable model to the actual world.</li>
+                </ul>
+            </div>
+            <hr class="line">
+            <div id="work-item">
+                <div>
+                    <h3>Nutrition Information System (NLP - RAG).</h3>
+                    <span>Project</span>
+                </div>
+                <ul>
+                    <li>The research on a Retrieval-Augmented Generation (RAG) to provide the suitable one
+                        nutrition-related information.</li>
+                    <li>Used NLP, to obtain some information on knowledge sources.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
